@@ -6,7 +6,7 @@
 // flags: -mlasx -O3
 // source: src/inner_product_matrix_fp32_lasx.c
 
-TEXT ·inner_product_fp32_lasx(SB), $8-28
+TEXT ·inner_product_fp32_lasx(SB), $0-28
 	MOVV lhs+0(FP), R4
 	MOVV rhs+8(FP), R5
 	MOVV size+16(FP), R6

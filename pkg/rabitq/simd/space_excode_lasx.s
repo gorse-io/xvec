@@ -6,7 +6,7 @@
 // flags: -mlasx -ffreestanding -isystem /usr/lib/llvm-21/lib/clang/21/include -fno-vectorize -fno-slp-vectorize -O3
 // source: src/space_excode_lasx.c
 
-TEXT ·ip16_fxu1_lasx(SB), $8-28
+TEXT ·ip16_fxu1_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -99,7 +99,7 @@ LBB0_5:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu2_lasx(SB), $8-28
+TEXT ·ip64_fxu2_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -290,7 +290,7 @@ LBB1_11:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu3_lasx(SB), $8-28
+TEXT ·ip64_fxu3_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -533,7 +533,7 @@ LBB2_11:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu4_lasx(SB), $8-28
+TEXT ·ip16_fxu4_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -615,7 +615,7 @@ LBB3_5:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu5_lasx(SB), $8-28
+TEXT ·ip64_fxu5_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -861,7 +861,7 @@ LBB4_11:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu6_lasx(SB), $8-28
+TEXT ·ip64_fxu6_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -1063,7 +1063,7 @@ LBB5_11:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu7_lasx(SB), $8-28
+TEXT ·ip64_fxu7_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV compact_code+8(FP), R5
 	MOVV dim+16(FP), R6
@@ -1322,7 +1322,7 @@ LBB6_11:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu8_lasx(SB), $8-28
+TEXT ·ip16_fxu8_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV code+8(FP), R5
 	MOVV dim+16(FP), R6

@@ -564,7 +564,7 @@ LBB3_23:
 	WORD $0x07010113 // addi	sp, sp, 112
 	RET
 
-TEXT ·mask_ip_x0_q_rvv(SB), $8-28
+TEXT ·mask_ip_x0_q_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  data+8(FP), A1
 	MOV  padded_dimension+16(FP), A2

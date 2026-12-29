@@ -6,7 +6,7 @@
 // flags: -mlasx -fno-vectorize -fno-slp-vectorize -O3
 // source: src/inner_product_matrix_int8_lasx.c
 
-TEXT ·inner_product_int8_lasx(SB), $8-32
+TEXT ·inner_product_int8_lasx(SB), $0-32
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6

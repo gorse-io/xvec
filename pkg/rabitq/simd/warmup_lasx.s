@@ -6,7 +6,7 @@
 // flags: -mlasx -ffreestanding -isystem /usr/lib/llvm-21/lib/clang/21/include -fno-vectorize -fno-slp-vectorize -O3
 // source: src/warmup_lasx.c
 
-TEXT ·warmup_ip_x0_q_512_lasx(SB), $8-44
+TEXT ·warmup_ip_x0_q_512_lasx(SB), $0-44
 	MOVV data+0(FP), R4
 	MOVV query+8(FP), R5
 	MOVF delta+16(FP), F0

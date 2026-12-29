@@ -6,7 +6,7 @@
 // flags: -mavx -mfma -mavx512f -O3
 // source: src/inner_product_matrix_fp32_avx512.c
 
-TEXT ·inner_product_fp32_avx512(SB), $8-28
+TEXT ·inner_product_fp32_avx512(SB), $0-28
 	MOVQ lhs+0(FP), DI
 	MOVQ rhs+8(FP), SI
 	MOVQ size+16(FP), DX

@@ -6,7 +6,7 @@
 // flags: -msse2 -O3
 // source: src/inner_product_matrix_fp32_sse.c
 
-TEXT ·inner_product_fp32_sse(SB), $8-28
+TEXT ·inner_product_fp32_sse(SB), $0-28
 	MOVQ lhs+0(FP), DI
 	MOVQ rhs+8(FP), SI
 	MOVQ size+16(FP), DX

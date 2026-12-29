@@ -6,7 +6,7 @@
 // flags: -march=rv64imafdv -isystem /usr/lib/llvm-21/lib/clang/21/include -O3
 // source: src/warmup_rvv.c
 
-TEXT ·warmup_ip_x0_q_512_rvv(SB), $8-44
+TEXT ·warmup_ip_x0_q_512_rvv(SB), $0-44
 	MOV  data+0(FP), A0
 	MOV  query+8(FP), A1
 	MOVF delta+16(FP), FA0

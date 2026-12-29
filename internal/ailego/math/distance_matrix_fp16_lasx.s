@@ -6,7 +6,7 @@
 // flags: -mlasx -fno-vectorize -fno-slp-vectorize -O3
 // source: src/distance_matrix_fp16_lasx.c
 
-TEXT ·squared_euclidean_distance_fp16_lasx(SB), $8-28
+TEXT ·squared_euclidean_distance_fp16_lasx(SB), $0-28
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6
@@ -58,7 +58,7 @@ LBB0_3:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·inner_product_fp16_lasx(SB), $8-28
+TEXT ·inner_product_fp16_lasx(SB), $0-28
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6
@@ -108,7 +108,7 @@ LBB1_3:
 	MOVF F0, result+24(FP)
 	RET
 
-TEXT ·inner_product_and_squared_norm_fp16_lasx(SB), $8-44
+TEXT ·inner_product_and_squared_norm_fp16_lasx(SB), $0-44
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6

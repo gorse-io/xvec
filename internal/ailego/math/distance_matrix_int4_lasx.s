@@ -6,7 +6,7 @@
 // flags: -mlasx -fno-vectorize -fno-slp-vectorize -O3
 // source: src/distance_matrix_int4_lasx.c
 
-TEXT ·inner_product_int4_lasx(SB), $8-32
+TEXT ·inner_product_int4_lasx(SB), $0-32
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6
@@ -106,7 +106,7 @@ LBB0_7:
 	MOVV R4, result+24(FP)
 	RET
 
-TEXT ·squared_euclidean_int4_lasx(SB), $8-32
+TEXT ·squared_euclidean_int4_lasx(SB), $0-32
 	MOVV left+0(FP), R4
 	MOVV right+8(FP), R5
 	MOVV size+16(FP), R6

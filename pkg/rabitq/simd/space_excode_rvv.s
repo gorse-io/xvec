@@ -6,7 +6,7 @@
 // flags: -march=rv64imafdv -isystem /usr/lib/llvm-21/lib/clang/21/include -O3
 // source: src/space_excode_rvv.c
 
-TEXT ·ip16_fxu1_rvv(SB), $8-28
+TEXT ·ip16_fxu1_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -128,7 +128,7 @@ LBB0_12:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu2_rvv(SB), $8-28
+TEXT ·ip64_fxu2_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -266,7 +266,7 @@ LBB1_12:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu3_rvv(SB), $8-28
+TEXT ·ip64_fxu3_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -425,7 +425,7 @@ LBB2_12:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu4_rvv(SB), $8-28
+TEXT ·ip16_fxu4_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -564,7 +564,7 @@ LBB3_12:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu5_rvv(SB), $8-28
+TEXT ·ip64_fxu5_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -733,7 +733,7 @@ LBB4_12:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu6_rvv(SB), $8-28
+TEXT ·ip64_fxu6_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -906,7 +906,7 @@ LBB5_14:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu7_rvv(SB), $8-28
+TEXT ·ip64_fxu7_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2
@@ -1116,7 +1116,7 @@ LBB6_15:
 	MOVF FA0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu8_rvv(SB), $8-28
+TEXT ·ip16_fxu8_rvv(SB), $0-28
 	MOV  query+0(FP), A0
 	MOV  code+8(FP), A1
 	MOV  dim+16(FP), A2

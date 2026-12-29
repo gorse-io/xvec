@@ -6,7 +6,7 @@
 // flags: -mavx2 -O3
 // source: src/warmup_avx2.c
 
-TEXT ·warmup_ip_x0_q_512_avx2(SB), $8-44
+TEXT ·warmup_ip_x0_q_512_avx2(SB), $0-44
 	MOVQ  data+0(FP), DI
 	MOVQ  query+8(FP), SI
 	MOVSS delta+16(FP), X0
