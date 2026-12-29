@@ -33,7 +33,7 @@ GLOBL __goat_data_2e4c435049325f30<>(SB), 8, $32
 DATA __goat_data_2e4c435049325f31<>+0x000(SB)/2, $0x0001
 GLOBL __goat_data_2e4c435049325f31<>(SB), 8, $2
 
-TEXT ·inner_product_int4_avx2(SB), $8-48
+TEXT ·inner_product_int4_avx2(SB), $0-48
 	MOVQ         left+0(FP), DI
 	MOVQ         right+8(FP), SI
 	MOVQ         size+16(FP), DX
@@ -118,7 +118,7 @@ LBB0_1:
 	MOVQ AX, result+40(FP)
 	RET
 
-TEXT ·squared_euclidean_int4_avx2(SB), $8-48
+TEXT ·squared_euclidean_int4_avx2(SB), $0-48
 	MOVQ         left+0(FP), DI
 	MOVQ         right+8(FP), SI
 	MOVQ         size+16(FP), DX

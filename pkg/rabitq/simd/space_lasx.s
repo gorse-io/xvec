@@ -548,7 +548,7 @@ LBB3_15:
 LBB3_16:
 	RET
 
-TEXT ·mask_ip_x0_q_lasx(SB), $8-28
+TEXT ·mask_ip_x0_q_lasx(SB), $0-28
 	MOVV query+0(FP), R4
 	MOVV data+8(FP), R5
 	MOVV padded_dimension+16(FP), R6

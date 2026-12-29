@@ -6,7 +6,7 @@
 // flags: -march=rv64imafdv -isystem /usr/lib/llvm-21/lib/clang/21/include -O3
 // source: src/inner_product_matrix_fp32_rvv.c
 
-TEXT ·inner_product_fp32_rvv(SB), $8-28
+TEXT ·inner_product_fp32_rvv(SB), $0-28
 	MOV  lhs+0(FP), A0
 	MOV  rhs+8(FP), A1
 	MOV  size+16(FP), A2

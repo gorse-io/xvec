@@ -49,24 +49,24 @@ TEXT ·packing_3bit_excode_neon(SB), $0-24
 	WORD $0xf2e02049          // movk	x9, #258, lsl #48
 
 LBB1_2:
-	WORD $0x8b08000a // add	x10, x0, x8
+	WORD $0x8b08000b // add	x11, x0, x8
 	WORD $0x91010108 // add	x8, x8, #64
-	WORD $0xad401143 // ldp	q3, q4, [x10]
+	WORD $0xad401163 // ldp	q3, q4, [x11]
 	WORD $0xeb02011f // cmp	x8, x2
 	WORD $0x6f0e0465 // ushr	v5.16b, v3.16b, #2
 	WORD $0x6f0e0486 // ushr	v6.16b, v4.16b, #2
 	WORD $0x4f0a5484 // shl	v4.16b, v4.16b, #2
 	WORD $0x4e201c63 // and	v3.16b, v3.16b, v0.16b
-	WORD $0x9e6600ab // fmov	x11, d5
+	WORD $0x9e6600aa // fmov	x10, d5
 	WORD $0x4e183cac // mov	x12, v5.d[1]
 	WORD $0x9e6600cd // fmov	x13, d6
 	WORD $0x4e183cce // mov	x14, v6.d[1]
-	WORD $0xad411945 // ldp	q5, q6, [x10, #32]
+	WORD $0xad411965 // ldp	q5, q6, [x11, #32]
 	WORD $0x4e211c84 // and	v4.16b, v4.16b, v1.16b
 	WORD $0x9200c1ad // and	x13, x13, #0x101010101010101
-	WORD $0x9200c16b // and	x11, x11, #0x101010101010101
+	WORD $0x9200c14a // and	x10, x10, #0x101010101010101
 	WORD $0x6f0e04a7 // ushr	v7.16b, v5.16b, #2
-	WORD $0x9b097daa // mul	x10, x13, x9
+	WORD $0x9b097dab // mul	x11, x13, x9
 	WORD $0x6f0e04d0 // ushr	v16.16b, v6.16b, #2
 	WORD $0x9200c18c // and	x12, x12, #0x101010101010101
 	WORD $0x9200c1ce // and	x14, x14, #0x101010101010101
@@ -80,7 +80,7 @@ LBB1_2:
 	WORD $0x9b097dce // mul	x14, x14, x9
 	WORD $0x9e660211 // fmov	x17, d16
 	WORD $0x4e221ca5 // and	v5.16b, v5.16b, v2.16b
-	WORD $0x9b097d6b // mul	x11, x11, x9
+	WORD $0x9b097d4a // mul	x10, x10, x9
 	WORD $0x9200c1ef // and	x15, x15, #0x101010101010101
 	WORD $0x9200c1ad // and	x13, x13, #0x101010101010101
 	WORD $0x9200c231 // and	x17, x17, #0x101010101010101
@@ -92,10 +92,10 @@ LBB1_2:
 	WORD $0x92781d8c // and	x12, x12, #0xff00
 	WORD $0x9b097def // mul	x15, x15, x9
 	WORD $0x92781dce // and	x14, x14, #0xff00
-	WORD $0xb378fd6c // bfxil	x12, x11, #56, #8
+	WORD $0xb378fd4c // bfxil	x12, x10, #56, #8
 	WORD $0x4ea31c83 // orr	v3.16b, v4.16b, v3.16b
 	WORD $0x9b097e31 // mul	x17, x17, x9
-	WORD $0xb378fd4e // bfxil	x14, x10, #56, #8
+	WORD $0xb378fd6e // bfxil	x14, x11, #56, #8
 	WORD $0xd370fdaa // lsr	x10, x13, #48
 	WORD $0x9b097e10 // mul	x16, x16, x9
 	WORD $0xaa0e418c // orr	x12, x12, x14, lsl #16

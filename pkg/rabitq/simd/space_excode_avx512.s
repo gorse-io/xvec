@@ -6,7 +6,7 @@
 // flags: -mavx512f -mavx512dq -mavx512bw -O3
 // source: src/space_excode_avx512.c
 
-TEXT ·ip16_fxu1_avx512(SB), $8-28
+TEXT ·ip16_fxu1_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -82,7 +82,7 @@ LBB0_2:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu2_avx512(SB), $8-28
+TEXT ·ip64_fxu2_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -142,7 +142,7 @@ LBB1_3:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu3_avx512(SB), $8-28
+TEXT ·ip64_fxu3_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -225,7 +225,7 @@ LBB2_2:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu4_avx512(SB), $8-28
+TEXT ·ip16_fxu4_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -272,7 +272,7 @@ LBB3_3:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu5_avx512(SB), $8-28
+TEXT ·ip64_fxu5_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -355,7 +355,7 @@ LBB4_2:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu6_avx512(SB), $8-28
+TEXT ·ip64_fxu6_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -423,7 +423,7 @@ LBB5_3:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip64_fxu7_avx512(SB), $8-28
+TEXT ·ip64_fxu7_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ compact_code+8(FP), SI
 	MOVQ dim+16(FP), DX
@@ -514,7 +514,7 @@ LBB6_2:
 	MOVSS X0, result+24(FP)
 	RET
 
-TEXT ·ip16_fxu8_avx512(SB), $8-28
+TEXT ·ip16_fxu8_avx512(SB), $0-28
 	MOVQ query+0(FP), DI
 	MOVQ code+8(FP), SI
 	MOVQ dim+16(FP), DX

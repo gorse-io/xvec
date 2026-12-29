@@ -6,7 +6,7 @@
 // flags: -msse2 -O3
 // source: src/mips_euclidean_distance_matrix_fp32_sse.c
 
-TEXT ·inner_product_and_squared_norm_fp32_sse(SB), $8-44
+TEXT ·inner_product_and_squared_norm_fp32_sse(SB), $0-44
 	MOVQ lhs+0(FP), DI
 	MOVQ rhs+8(FP), SI
 	MOVQ size+16(FP), DX

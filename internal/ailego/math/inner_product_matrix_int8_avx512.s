@@ -6,7 +6,7 @@
 // flags: -mavx2 -mavx512f -mavx512bw -O3
 // source: src/inner_product_matrix_int8_avx512.c
 
-TEXT ·inner_product_int8_avx512(SB), $8-32
+TEXT ·inner_product_int8_avx512(SB), $0-32
 	MOVQ lhs+0(FP), DI
 	MOVQ rhs+8(FP), SI
 	MOVQ size+16(FP), DX
